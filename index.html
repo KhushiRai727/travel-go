@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>TravelGo - Explore The World</title>
+<style>
+/* Simple Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #f5f7ff;
+  color: #222;
+}
+
+/* Header */
+header {
+  background: #0066ff;
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header h1 { margin: 0; font-size: 24px; }
+header h1 span { color: #ffcc00; }
+nav a { color: white; text-decoration: none; margin-left: 20px; font-weight: 600; }
+nav a:hover { color: #ffcc00; }
+
+/* Hero Banner */
+.hero {
+  background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200') no-repeat center/cover;
+  height: 350px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+.hero h2 { font-size: 42px; margin: 0; text-shadow: 2px 2px 5px black; }
+.hero p { font-size: 18px; margin: 10px 0 20px; text-shadow: 1px 1px 3px black; }
+.hero button { background: #ffcc00; border: none; padding: 12px 25px; border-radius: 20px; font-size: 16px; font-weight: 700; cursor: pointer; }
+.hero button:hover { background: white; }
+
+/* Container */
+.container { padding: 30px; text-align: center; }
+.container h2 { color: #0066ff; font-size: 30px; }
+
+/* Cards */
+.cards { display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; margin-top: 20px; }
+.card { background: white; width: 280px; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); overflow: hidden; }
+.card img { width: 100%; height: 180px; object-fit: cover; }
+.card h3 { margin: 12px 0 5px; font-size: 20px; color: #0066ff; }
+.card p { font-size: 14px; padding: 0 15px 10px; color: #555; }
+.card button { background: #0066ff; color: white; border: none; padding: 8px 18px; border-radius: 20px; margin-bottom: 15px; cursor: pointer; }
+.card button:hover { background: #ffcc00; color: black; }
+
+/* About */
+.about { background: white; padding: 30px; margin: 30px; border-radius: 15px; }
+
+/* Contact */
+form { max-width: 400px; margin: auto; display: flex; flex-direction: column; gap: 10px; }
+input, textarea { padding: 10px; border-radius: 8px; border: 1px solid #ccc; font-family: 'Poppins', sans-serif; }
+form button { background: #0066ff; color: white; border: none; padding: 12px; border-radius: 20px; font-weight: 700; cursor: pointer; }
+
+footer { background: #222; color: white; text-align: center; padding: 15px; margin-top: 30px; font-size: 14px; }
+</style>
+</head>
+<body>
+
+<header>
+<h1>Travel<span>Go</span></h1>
+<nav>
+<a href="#home">Home</a>
+<a href="#places">Places</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<div class="hero" id="home">
+<h2>Explore The World With Us</h2>
+<p>Best destinations, affordable packages, unforgettable memories</p>
+<button onclick="document.getElementById('places').scrollIntoView({behavior:'smooth'})">View Places</button>
+</div>
+
+<div class="container" id="places">
+<h2>Popular Destinations</h2>
+<div class="cards">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1527631746610-bca00a040d60?w=600">
+<h3>Goa, India</h3>
+<p>Beautiful beaches, nightlife and water sports. 3 Days - Rs. 8,999</p>
+<button>Book Now</button>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?w=600">
+<h3>Bali, Indonesia</h3>
+<p>Tropical paradise with temples and beaches. 5 Days - Rs. 24,999</p>
+<button>Book Now</button>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=600">
+<h3>Paris, France</h3>
+<p>City of love, Eiffel Tower & tasty food. 6 Days - Rs. 59,999</p>
+<button>Book Now</button>
+</div>
+</div>
+</div>
+
+<div class="about" id="about">
+<h2 style="text-align:center; color:#0066ff;">About Us</h2>
+<p style="text-align:center; max-width:700px; margin:auto;">We are TravelGo, a beginner-friendly travel agency started in 2024. We help you find the best places to visit with low budget and full enjoyment. Our mission is to make travel easy for everyone.</p>
+</div>
+
+<div class="container" id="contact">
+<h2>Contact Us</h2>
+<form onsubmit="alert('Thanks! We will call you soon.'); return false;">
+<input type="text" placeholder="Your Name" required>
+<input type="email" placeholder="Your Email" required>
+<textarea rows="3" placeholder="Where do you want to travel?"></textarea>
+<button type="submit">Send Message</button>
+</form>
+</div>
+
+<footer>© 2026 TravelGo - Made by Beginner | All Rights Reserved</footer>
+
+</body>
+</html>
